@@ -1,10 +1,15 @@
 .DS_Store
+Thumbs.db
+.env
 
 application/cache/*
 !application/cache/index.html
 
 application/logs/*
 !application/logs/index.html
+
+application/sessions/*
+!application/sessions/index.html
 
 !application/*/.htaccess
 
@@ -21,6 +26,7 @@ user_guide_src/cilexer/pycilexer.egg-info/*
 #-------------------------
 /nbproject/
 .idea/*
+.vscode/
 
 ## Sublime Text cache files
 *.tmlanguage.cache
